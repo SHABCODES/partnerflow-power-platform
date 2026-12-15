@@ -2,7 +2,7 @@
 
 A personal portfolio project. It automates the front of a revenue funnel for a partner-driven robotics business: intake, qualification, approval routing, notification, and funnel reporting. All data is synthetic. It runs in a development or trial environment, not production, and makes no claim of real business impact.
 
-**Status:** Designed. Build in progress, not yet tested.
+**Status:** Designed. Rules-based scoring script and evaluation done in Python (see `docs/EVALUATION.md`). Power Platform build (Dataverse, Power Apps, Power Automate, Power BI): planned, not started. Update this line when work begins.
 
 ## What it does
 

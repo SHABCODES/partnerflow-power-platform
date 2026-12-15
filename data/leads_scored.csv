@@ -1,0 +1,61 @@
+lead_id,company,rules_score,rules_tier,my_tier,route
+L001,Nord Automation,100,A,A,One approval
+L002,Alpen Systems,20,C,C,One approval
+L003,Quanta Logistics,63,B,B,Rejected
+L004,Vertex Automation,55,B,B,One approval
+L005,Vertex Automation,80,A,A,Manual Review (duplicate)
+L006,Rhein Integration,90,A,A,Two approvals
+L007,Delta Automation,72,A,A,Manual Review
+L008,Orbit Systems,34,C,C,Rejected
+L009,Pylon Robotics GmbH,92,A,A,One approval
+L010,Volta Solutions,50,B,B,One approval
+L011,Vertex Engineering,50,B,B,One approval
+L012,Fjord Automation,80,A,B,Two approvals
+L013,Mosaic Solutions,55,B,B,One approval
+L014,Lumen Logistics,100,A,A,One approval
+L015,Cobalt Solutions,82,A,A,One approval
+L016,Zenith Industrial,90,A,A,One approval
+L017,Alpen Integration,63,B,B,One approval
+L018,Volta Technik,52,B,B,One approval
+L019,Aurora Industrial,75,A,A,One approval
+L020,Helix Solutions,76,A,B,One approval
+L021,Atlas Systems,56,B,B,One approval
+L022,Kappa Engineering,75,A,B,One approval
+L023,Mosaic Integration,15,C,C,One approval
+L024,Kappa Systems,46,B,B,One approval
+L025,Quanta Integration,82,A,A,One approval
+L026,Delta Engineering,60,B,B,One approval
+L027,Delta Robotics GmbH,38,C,C,One approval
+L028,Zenith Systems,35,C,B,One approval
+L029,Delta Logistics,80,A,A,One approval
+L030,Aurora Logistics,43,B,C,One approval
+L031,Aurora Solutions,76,A,B,One approval
+L032,Alpen Logistics,72,A,A,One approval
+L033,Aurora Technik,75,A,A,One approval
+L034,Aurora Integration,90,A,A,One approval
+L035,Orbit Integration,82,A,A,Two approvals
+L036,Zenith Engineering,75,A,B,One approval
+L037,Delta Systems,72,A,A,One approval
+L038,Aurora Systems,40,B,B,One approval
+L039,Terra Logistics,66,B,B,One approval
+L040,Vertex Robotics GmbH,54,B,B,One approval
+L041,Pylon Integration,58,B,B,One approval
+L042,Helix Robotics GmbH,86,A,B,One approval
+L043,Vertex Integration,63,B,B,One approval
+L044,Orbit Automation,75,A,B,One approval
+L045,Pylon Logistics,61,B,B,One approval
+L046,Delta Labs,80,A,A,One approval
+L047,Aurora Engineering,60,B,B,One approval
+L048,Cobalt Systems,56,B,B,One approval
+L049,Nord Engineering,60,B,B,One approval
+L050,Quanta Technik,49,B,B,One approval
+L051,Helix Industrial,54,B,B,One approval
+L052,Lumen Integration,43,B,B,One approval
+L053,Orbit Robotics GmbH,60,B,B,One approval
+L054,Terra Robotics GmbH,70,A,B,One approval
+L055,Mosaic Technik,55,B,B,One approval
+L056,Fjord Systems,60,B,B,One approval
+L057,Kappa Solutions,72,A,B,One approval
+L058,Rhein Logistics,40,B,B,One approval
+L059,Cobalt Integration,80,A,A,One approval
+L060,Atlas Integration,31,C,C,One approval
