@@ -2,7 +2,7 @@
 
 A personal portfolio project. It automates the front of a revenue funnel for a partner-driven robotics business: intake, qualification, approval routing, notification, and funnel reporting. All data is synthetic. It runs in a development or trial environment, not production, and makes no claim of real business impact.
 
-**Status:** fill this in honestly as you build (Designed / Built / Tested). Do not list a component as done until you have run it.
+**Status:** Designed. Build in progress, not yet tested.
 
 ## What it does
 
