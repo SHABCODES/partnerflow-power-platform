@@ -1,0 +1,61 @@
+lead_id,company,contact_name,contact_email,segment,region,source,employees,annual_robot_budget_eur,use_case,timeline_months,submitted_on,notes,my_tier
+L001,Nord Automation,Pierre Lindqvist,pierre.lindqvist@terrasystems.example,System Integrator,Italy,Webinar,300,400000,Palletizing and end-of-line packaging,3,2026-11-17,"Hot lead, already integrates 2 other cobot brands",A
+L002,Alpen Systems,Pierre Novak,pierre.novak@alpensystems.example,End Customer,DACH,Inbound Email,120,0,"Not sure yet, exploring options",24,2026-11-16,Student project,C
+L003,Quanta Logistics,Anna Berg,not-an-email,End Customer,Italy,Webinar,2500,20000,Lab automation and sample handling,3,2026-11-23,"DATA ERROR: invalid email, must be rejected by validation",B
+L004,Vertex Automation,Jonas Iyer,jonas.iyer@terraautomation.example,Distributor,UK,Inbound Email,300,400000,"Not sure yet, exploring options",24,2026-12-07,"DUPLICATE of L005 company name, must be flagged",B
+L005,Vertex Automation,Arjun Keller,arjun.keller@vertexautomation.example,Technology Partner,UK,Inbound Email,120,120000,Palletizing and end-of-line packaging,3,2026-11-26,"DUPLICATE of L004 company name, must be flagged",A
+L006,Rhein Integration,Elena Garcia,elena.garcia@rheinintegration.example,Distributor,North America,Webinar,9000,1500000,Assembly of small electronic parts,1,2026-11-02,"Over EUR 1M, needs second approver (director)",A
+L007,Delta Automation,Marta Novak,marta.novak@deltaautomation.example,Technology Partner,Spain,Website Form,9000,50000,Warehouse picking and sorting,6,2026-12-11,"Competitor employee asking for pricing, route to manual review",A
+L008,Orbit Systems,Elena Garcia,elena.garcia@orbitsystems.example,End Customer,France,Website Form,800,20000,,12,2026-11-03,DATA ERROR: use case missing,C
+L009,Pylon Robotics GmbH,Pierre Moreno,pierre.moreno@pylonrobotics.example,System Integrator,Nordics,Webinar,2500,400000,Service robot pilot for retail,6,2026-11-30,,A
+L010,Volta Solutions,Greta Weber,greta.weber@voltasolutions.example,Technology Partner,France,Website Form,60,120000,Service robot pilot for retail,24,2026-12-10,,B
+L011,Vertex Engineering,Ravi Novak,ravi.novak@vertexengineering.example,Technology Partner,Nordics,Inbound Email,8,120000,Machine tending for CNC cells,24,2026-11-27,,B
+L012,Fjord Automation,Marta Patel,marta.patel@fjordautomation.example,System Integrator,DACH,Webinar,300,1500000,Lab automation and sample handling,24,2026-12-08,,B
+L013,Mosaic Solutions,Marta Schmidt,marta.schmidt@mosaicsolutions.example,Technology Partner,Italy,Inbound Email,8,50000,"Not sure yet, exploring options",1,2026-12-07,,B
+L014,Lumen Logistics,Pierre Fischer,pierre.fischer@lumenlogistics.example,System Integrator,France,Trade Fair,9000,400000,Lab automation and sample handling,3,2026-11-02,,A
+L015,Cobalt Solutions,Hannah Iyer,hannah.iyer@cobaltsolutions.example,System Integrator,India,Website Form,120,120000,Service robot pilot for retail,6,2026-11-16,,A
+L016,Zenith Industrial,Pierre Rossi,pierre.rossi@zenithindustrial.example,System Integrator,UK,Trade Fair,120,50000,Palletizing and end-of-line packaging,1,2026-10-30,,A
+L017,Alpen Integration,Anna Iyer,anna.iyer@alpenintegration.example,System Integrator,UK,Trade Fair,120,20000,"Not sure yet, exploring options",3,2026-11-10,,B
+L018,Volta Technik,Pierre Berg,pierre.berg@voltatechnik.example,Technology Partner,North America,LinkedIn,120,0,Service robot pilot for retail,6,2026-11-17,,B
+L019,Aurora Industrial,Anna Keller,anna.keller@auroraindustrial.example,End Customer,France,Trade Fair,2500,120000,Machine tending for CNC cells,3,2026-12-02,,A
+L020,Helix Solutions,Elena Martin,elena.martin@helixsolutions.example,Distributor,Nordics,LinkedIn,120,400000,Machine tending for CNC cells,12,2026-11-09,,B
+L021,Atlas Systems,Clara Berg,clara.berg@atlassystems.example,Research Institute,Spain,Website Form,2500,50000,Warehouse picking and sorting,12,2026-12-11,,B
+L022,Kappa Engineering,Elena Garcia,elena.garcia@kappaengineering.example,System Integrator,North America,Referral,2500,120000,"Not sure yet, exploring options",3,2026-12-02,,B
+L023,Mosaic Integration,Marco Moreno,marco.moreno@mosaicintegration.example,Research Institute,DACH,Webinar,800,0,"Not sure yet, exploring options",24,2026-11-11,,C
+L024,Kappa Systems,Lukas Iyer,lukas.iyer@kappasystems.example,Research Institute,Italy,Trade Fair,25,120000,Warehouse picking and sorting,12,2026-12-07,,B
+L025,Quanta Integration,Anna Dubois,anna.dubois@quantaintegration.example,Technology Partner,France,LinkedIn,800,400000,Warehouse picking and sorting,6,2026-11-29,,A
+L026,Delta Engineering,Ines Garcia,ines.garcia@deltaengineering.example,System Integrator,North America,Referral,25,0,Machine tending for CNC cells,1,2026-11-10,,B
+L027,Delta Robotics GmbH,Clara Rossi,clara.rossi@deltarobotics.example,Research Institute,Spain,Referral,300,20000,Quality inspection with vision,24,2026-11-03,,C
+L028,Zenith Systems,Hannah Garcia,hannah.garcia@zenithsystems.example,End Customer,France,Website Form,300,0,Machine tending for CNC cells,24,2026-12-05,,B
+L029,Delta Logistics,Tomas Schmidt,tomas.schmidt@deltalogistics.example,Technology Partner,Spain,Webinar,300,50000,Quality inspection with vision,1,2026-12-09,,A
+L030,Aurora Logistics,Jonas Berg,jonas.berg@auroralogistics.example,System Integrator,Italy,Webinar,300,20000,"Not sure yet, exploring options",24,2026-10-30,,C
+L031,Aurora Solutions,Lukas Fischer,lukas.fischer@aurorasolutions.example,System Integrator,Italy,Inbound Email,8,400000,Lab automation and sample handling,12,2026-12-06,,B
+L032,Alpen Logistics,Clara Berg,clara.berg@alpenlogistics.example,Distributor,DACH,Referral,120,120000,Machine tending for CNC cells,6,2026-11-09,,A
+L033,Aurora Technik,Clara Fischer,clara.fischer@auroratechnik.example,End Customer,Spain,Website Form,60,400000,Palletizing and end-of-line packaging,3,2026-11-23,,A
+L034,Aurora Integration,Greta Moreno,greta.moreno@auroraintegration.example,System Integrator,France,LinkedIn,8,400000,Warehouse picking and sorting,3,2026-11-15,,A
+L035,Orbit Integration,Pierre Bianchi,pierre.bianchi@orbitintegration.example,System Integrator,UK,Referral,25,1500000,Quality inspection with vision,6,2026-11-03,,A
+L036,Zenith Engineering,Arjun Novak,arjun.novak@zenithengineering.example,End Customer,UK,Trade Fair,25,400000,Quality inspection with vision,3,2026-11-07,,B
+L037,Delta Systems,Elena Schmidt,elena.schmidt@deltasystems.example,System Integrator,UK,LinkedIn,25,50000,Warehouse picking and sorting,6,2026-12-12,,A
+L038,Aurora Systems,Greta Novak,greta.novak@aurorasystems.example,Technology Partner,Spain,Referral,2500,0,Assembly of small electronic parts,24,2026-11-24,,B
+L039,Terra Logistics,Ines Bianchi,ines.bianchi@terralogistics.example,Technology Partner,UK,LinkedIn,300,50000,Warehouse picking and sorting,12,2026-11-02,,B
+L040,Vertex Robotics GmbH,Sofia Bianchi,sofia.bianchi@vertexrobotics.example,Technology Partner,DACH,Referral,300,20000,Assembly of small electronic parts,12,2026-11-16,,B
+L041,Pylon Integration,Greta Fischer,greta.fischer@pylonintegration.example,Technology Partner,Italy,Webinar,25,20000,Assembly of small electronic parts,1,2026-11-29,,B
+L042,Helix Robotics GmbH,Pierre Patel,pierre.patel@helixrobotics.example,System Integrator,France,LinkedIn,2500,400000,Warehouse picking and sorting,12,2026-11-13,,B
+L043,Vertex Integration,Tomas Weber,tomas.weber@vertexintegration.example,System Integrator,France,LinkedIn,120,20000,"Not sure yet, exploring options",1,2026-11-09,,B
+L044,Orbit Automation,Greta Patel,greta.patel@orbitautomation.example,Technology Partner,UK,LinkedIn,2500,400000,"Not sure yet, exploring options",3,2026-11-14,,B
+L045,Pylon Logistics,Arjun Keller,arjun.keller@pylonlogistics.example,End Customer,Nordics,Inbound Email,9000,120000,Quality inspection with vision,12,2026-12-10,,B
+L046,Delta Labs,Hannah Rossi,hannah.rossi@deltalabs.example,Distributor,Italy,Website Form,120,50000,Lab automation and sample handling,3,2026-12-10,,A
+L047,Aurora Engineering,Ravi Bianchi,ravi.bianchi@auroraengineering.example,Distributor,DACH,Website Form,2500,50000,Palletizing and end-of-line packaging,24,2026-11-20,,B
+L048,Cobalt Systems,Sofia Berg,sofia.berg@cobaltsystems.example,Research Institute,India,LinkedIn,120,50000,Quality inspection with vision,12,2026-11-13,,B
+L049,Nord Engineering,Ines Berg,ines.berg@nordengineering.example,Distributor,India,Webinar,60,400000,Lab automation and sample handling,24,2026-11-10,,B
+L050,Quanta Technik,Lukas Keller,lukas.keller@quantatechnik.example,End Customer,India,Website Form,9000,20000,Quality inspection with vision,12,2026-11-24,,B
+L051,Helix Industrial,Greta Fischer,greta.fischer@helixindustrial.example,Distributor,India,Referral,2500,20000,Machine tending for CNC cells,12,2026-12-13,,B
+L052,Lumen Integration,Greta Keller,greta.keller@lumenintegration.example,End Customer,DACH,Trade Fair,120,20000,Palletizing and end-of-line packaging,24,2026-12-05,,B
+L053,Orbit Robotics GmbH,Lukas Dubois,lukas.dubois@orbitrobotics.example,Technology Partner,Spain,LinkedIn,300,120000,Lab automation and sample handling,24,2026-11-06,,B
+L054,Terra Robotics GmbH,Lukas Dubois,lukas.dubois@terrarobotics.example,Research Institute,DACH,Referral,2500,50000,Warehouse picking and sorting,1,2026-11-07,,B
+L055,Mosaic Technik,Greta Dubois,greta.dubois@mosaictechnik.example,End Customer,DACH,Referral,2500,120000,Machine tending for CNC cells,24,2026-11-03,,B
+L056,Fjord Systems,Arjun Patel,arjun.patel@fjordsystems.example,End Customer,France,LinkedIn,800,120000,"Not sure yet, exploring options",3,2026-11-17,,B
+L057,Kappa Solutions,Sofia Dubois,sofia.dubois@kappasolutions.example,Research Institute,North America,LinkedIn,2500,400000,Quality inspection with vision,6,2026-11-29,,B
+L058,Rhein Logistics,Pierre Berg,pierre.berg@rheinlogistics.example,End Customer,North America,Inbound Email,2500,20000,"Not sure yet, exploring options",6,2026-12-03,,B
+L059,Cobalt Integration,Sofia Schmidt,sofia.schmidt@cobaltintegration.example,Distributor,Nordics,Inbound Email,300,50000,Warehouse picking and sorting,1,2026-11-29,,A
+L060,Atlas Integration,Ines Moreno,ines.moreno@atlasintegration.example,End Customer,North America,LinkedIn,8,0,Warehouse picking and sorting,12,2026-10-31,,C
